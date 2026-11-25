@@ -1,0 +1,5 @@
+mediapipe>=0.10.14
+opencv-python>=4.9
+numpy>=1.26
+gradio_client>=1.0
+pytest>=8.0
