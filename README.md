@@ -1,5 +1,9 @@
 # AirDraw AI
 
+[![tests](https://github.com/malek660/airdraw-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/malek660/airdraw-ai/actions/workflows/tests.yml)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
+![license](https://img.shields.io/badge/license-MIT-green)
+
 Draw in the air with your finger in front of a plain webcam — then one gesture turns the doodle into a finished artwork with generative AI.
 
 | Air sketch (webcam) | → AI watercolor | → Neon style |
